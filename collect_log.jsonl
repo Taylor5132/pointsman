@@ -181,3 +181,4 @@
 {"polled_at": "2026-12-13T13:55:08.636992+00:00", "seen": 7, "collected": 4, "skipped: already has a Team label": 3}
 {"polled_at": "2026-12-14T04:57:15.450102+00:00", "seen": 8, "collected": 8}
 {"polled_at": "2026-12-14T22:16:42.643536+00:00", "seen": 32, "skipped: already has a Team label": 19, "collected": 13, "alerts": 1}
+{"polled_at": "2026-12-15T16:03:47.673452+00:00", "seen": 24, "collected": 10, "skipped: already has a Team label": 13, "skipped: bot author": 1}

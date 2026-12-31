@@ -247,3 +247,4 @@
 {"polled_at": "2026-12-30T22:55:09.847775+00:00"}
 {"polled_at": "2026-12-31T03:35:00.262362+00:00", "seen": 3, "collected": 1, "skipped: already has a Team label": 2}
 {"polled_at": "2026-12-31T11:29:51.857769+00:00", "seen": 1, "skipped: already has a Team label": 1}
+{"polled_at": "2026-12-31T18:57:46.798990+00:00", "seen": 3, "skipped: already has a Team label": 1, "collected": 2}
